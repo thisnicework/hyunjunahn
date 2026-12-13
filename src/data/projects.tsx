@@ -31,17 +31,32 @@ export const projects: Project[] = [
         label: 'How to do something for a stone',
         year: '2026',
         title: 'How to do something for a stone',
-        textAlign: 'left',
+        textAlign: 'justify',
+        descriptionWidth: '430px',
         descriptionSnippet: (
             <>
-                Coming soon
+                An unmoving stone sits on the floor, and a robot driven by artificial intelligence keeps approaching it to speak. Hesitantly, the robot moves toward the stone, bumps into it, backs away, and tries again, photographing the surface with its camera each time. A language model turns those images into the robot's words. They are spoken aloud and projected as text on the wall. Reading the cracks and marks on the surface, the robot slowly guesses over the course of a day where the stone came from. The stone never responds. Still, as viewers follow the robot's words and movements, they begin to look at the stone differently, as something that can be addressed rather than a mere object.
             </>
         ),
+        specs: [
+            'Motorized robot and stone',
+            'with computer vision',
+            'Dimensions variable'
+        ],
+        services: [
+            '4-Wheel Drive',
+            'Teensy 4.0',
+            'Raspberry Pi 3B+',
+            'OpenCV',
+            'gemma3:12b',
+            'Projection Mapping',
+            'Mac Mini'
+        ],
         team: {
             name: 'LaNA',
             members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
         },
-        // imageSrc: '/image/howtodosomethingforastone.jpg',
+        imageSrc: '/image/IMG_9233.JPG',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
