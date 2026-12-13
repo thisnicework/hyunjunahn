@@ -27,6 +27,23 @@ export const projects: Project[] = [
         isProfile: true,
     },
     {
+        id: 'greenpig',
+        label: 'Green Pig',
+        year: '2026',
+        title: 'Green Pig',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Coming soon
+            </>
+        ),
+        team: {
+            members: ['Hyunjun Ahn', 'Hyungjin Ahn']
+        },
+        // imageSrc: '/image/greenpig.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
         id: 'howtodosomethingforastone',
         label: 'How to do something for a stone',
         year: '2026',
