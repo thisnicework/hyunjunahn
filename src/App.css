@@ -374,6 +374,7 @@ html.dark-mode .social-icon {
   }
 
   #option>#name {
+    flex-basis: 100%;
     font-size: 22.1px;
     margin-bottom: 0;
   }
