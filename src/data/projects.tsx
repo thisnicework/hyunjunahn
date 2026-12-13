@@ -81,24 +81,6 @@ export const projects: Project[] = [
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
-        id: 'device',
-        label: 'Device',
-        year: '2026',
-        title: 'Device',
-        textAlign: 'left',
-        descriptionSnippet: (
-            <>
-                Not archived yet
-            </>
-        ),
-        team: {
-            name: 'LaNA',
-            members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
-        },
-        // imageSrc: '/image/device.jpg',
-        // vimeoLink: 'https://vimeo.com/placeholder'
-    },
-    {
         id: 'personaldecoder',
         label: 'Personal Decoder',
         year: '2026',

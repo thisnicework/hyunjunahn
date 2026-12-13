@@ -273,12 +273,6 @@ html.dark-mode .social-icon {
   background-repeat: no-repeat;
 }
 
-#device .project-image {
-  background-position: 50% 50%;
-  background-size: 100%;
-  max-width: 670px;
-}
-
 #personaldecoder .project-image {
   background-position: 50% 50%;
   background-size: 100%;
