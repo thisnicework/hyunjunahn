@@ -8,7 +8,7 @@ const distPath = path.join(__dirname, 'dist');
 // 작품 데이터 (제목 추가!)
 const projects = [
     { id: 'greenpig', title: 'Green Pig', image: 'DSC00800.jpg' },
-    { id: 'howtodosomethingforastone', title: 'How to do something for a stone', image: 'IMG_9233.JPG' },
+    { id: 'howtodosomethingforastone', title: 'How to do something for a stone', image: 'IMG_9236.JPG' },
     { id: 'device', title: 'Device', image: 'DSC00800.jpg' },
     { id: 'personaldecoder', title: 'Personal Decoder', image: 'DSC00800.jpg' },
     { id: 'fishtank', title: 'Fish Tank', image: 'DSC01525.JPG' },

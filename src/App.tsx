@@ -90,8 +90,10 @@ const ProfileContent = ({ imgCount }: { imgCount: number }) => (
   </div>
 )
 
-const ProjectContent = ({ project, fishTankImgId }: { project: Project, fishTankImgId: string }) => {
+const ProjectContent = ({ project, fishTankImgId, slideshowIndex }: { project: Project, fishTankImgId: string, slideshowIndex: number }) => {
   const isFishTank = project.id === 'fishtank';
+  const hasSlideshow = Boolean(project.imageSrcs && project.imageSrcs.length > 0);
+  const hasImage = isFishTank || hasSlideshow || Boolean(project.imageSrc);
   const imgRef = useRef<HTMLImageElement>(null);
   const textDivRef = useRef<HTMLDivElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -127,7 +129,7 @@ const ProjectContent = ({ project, fishTankImgId }: { project: Project, fishTank
       window.removeEventListener('resize', adjustMargin);
       if (imgElement) imgElement.removeEventListener('load', adjustMargin);
     };
-  }, [project.id, fishTankImgId]);
+  }, [project.id, fishTankImgId, slideshowIndex]);
 
   return (
     <div id={project.id} className="project-container">
@@ -157,6 +159,24 @@ const ProjectContent = ({ project, fishTankImgId }: { project: Project, fishTank
             fetchPriority="low"
           />
         </figure>
+      ) : hasSlideshow && project.imageSrcs ? (
+        <figure className="slideshow-figure">
+          {project.imageSrcs.map((src, idx) => (
+            <img
+              key={src}
+              ref={idx === 0 ? imgRef : undefined}
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              alt={idx === 0 ? project.title : ''}
+              className="slideshow-image"
+              style={{
+                opacity: slideshowIndex % project.imageSrcs!.length === idx ? 1 : 0,
+                backgroundImage: `url(${src})`,
+              }}
+              loading="eager"
+              fetchPriority={idx === 0 ? 'high' : 'low'}
+            />
+          ))}
+        </figure>
       ) : project.imageSrc ? (
         <img
           ref={imgRef}
@@ -172,7 +192,7 @@ const ProjectContent = ({ project, fishTankImgId }: { project: Project, fishTank
       <div
         className="project-details"
         ref={textDivRef}
-        style={!isFishTank && !project.imageSrc ? { height: 'auto', marginLeft: 0 } : undefined}
+        style={!hasImage ? { height: 'auto', marginLeft: 0 } : undefined}
       >
         <h1 className="project-title" ref={titleRef}>{project.title}{"\u2006"}({project.year})</h1>
         {project.specs && (
@@ -231,6 +251,7 @@ function App() {
 
   const [profileImgCount, setProfileImgCount] = useState(1)
   const [fishTankImgId, setFishTankImgId] = useState('DSC01525')
+  const [slideshowIndex, setSlideshowIndex] = useState(0)
   const [isDarkMode, setIsDarkMode] = useState(
     window.matchMedia('(prefers-color-scheme: dark)').matches
   )
@@ -345,6 +366,7 @@ function App() {
 
   // Timers for animated content
   useEffect(() => {
+    setSlideshowIndex(0)
     let interval: number | undefined
     if (activeProjectId === 'hyunjunahn') {
       interval = window.setInterval(() => {
@@ -354,9 +376,13 @@ function App() {
       interval = window.setInterval(() => {
         setFishTankImgId(prev => (prev === 'DSC01525' ? 'DSC01524' : 'DSC01525'))
       }, 1000)
+    } else if (activeProject?.imageSrcs && activeProject.imageSrcs.length > 1) {
+      interval = window.setInterval(() => {
+        setSlideshowIndex(prev => (prev + 1) % activeProject.imageSrcs!.length)
+      }, 1000)
     }
     return () => clearInterval(interval)
-  }, [activeProjectId])
+  }, [activeProjectId, activeProject])
 
   // Preload images
   useEffect(() => {
@@ -366,6 +392,8 @@ function App() {
       essentialImages.push('/image/DSC01525.JPG', '/image/DSC01524.JPG')
     } else if (activeProjectId === 'hyunjunahn') {
       essentialImages.push('/image/profile1.jpg', '/image/profile2.jpg')
+    } else if (activeProject?.imageSrcs) {
+      essentialImages.push(...activeProject.imageSrcs)
     }
 
     essentialImages.forEach(src => {
@@ -380,6 +408,14 @@ function App() {
         if (p.imageSrc && !essentialImages.includes(p.imageSrc)) {
           const img = new Image()
           img.src = p.imageSrc
+        }
+        if (p.imageSrcs) {
+          p.imageSrcs.forEach(src => {
+            if (!essentialImages.includes(src)) {
+              const img = new Image()
+              img.src = src
+            }
+          })
         }
       })
     });
@@ -433,7 +469,7 @@ function App() {
           activeProject.id === 'hyunjunahn' ? (
             <ProfileContent imgCount={profileImgCount} />
           ) : (
-            <ProjectContent project={activeProject} fishTankImgId={fishTankImgId} />
+            <ProjectContent project={activeProject} fishTankImgId={fishTankImgId} slideshowIndex={slideshowIndex} />
           )
         ) : null}
       </main>

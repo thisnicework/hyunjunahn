@@ -15,6 +15,7 @@ export interface Project {
     vimeoLink?: string;
     videoSrc?: string;
     imageSrc?: string;
+    imageSrcs?: string[];
     isProfile?: boolean;
     textAlign?: 'left' | 'right' | 'center' | 'justify';
     descriptionWidth?: string;
@@ -76,7 +77,7 @@ export const projects: Project[] = [
             name: 'LaNA',
             members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
         },
-        imageSrc: '/image/IMG_9233.JPG',
+        imageSrcs: ['/image/IMG_9236.JPG', '/image/IMG_9237.JPG'],
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
