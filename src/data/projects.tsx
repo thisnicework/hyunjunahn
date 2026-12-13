@@ -49,10 +49,16 @@ export const projects: Project[] = [
         year: '2026',
         title: 'How to do something for a stone',
         textAlign: 'justify',
-        descriptionWidth: '430px',
+        descriptionWidth: '530px',
         descriptionSnippet: (
             <>
-                An unmoving stone sits on the floor, and a robot driven by artificial intelligence keeps approaching it to speak. Hesitantly, the robot moves toward the stone, bumps into it, backs away, and tries again, photographing the surface with its camera each time. A language model turns those images into the robot's words. They are spoken aloud and projected as text on the wall. Reading the cracks and marks on the surface, the robot slowly guesses over the course of a day where the stone came from. The stone never responds. Still, as viewers follow the robot's words and movements, they begin to look at the stone differently, as something that can be addressed rather than a mere object.
+                An unmoving stone sits on the floor, and a robot driven by artificial intelligence keeps approaching it to speak.<br />
+                Hesitantly, the robot moves toward the stone, bumps into it, backs away, and tries again, photographing the surface with its camera each time.<br />
+                A language model turns those images into the robot's words.<br />
+                They are spoken aloud and projected as text on the wall.<br />
+                Reading the cracks and marks on the surface, the robot slowly guesses over the course of a day where the stone came from.<br />
+                The stone never responds.<br />
+                Still, as viewers follow the robot's words and movements, they begin to look at the stone differently, as something that can be addressed rather than a mere object.
             </>
         ),
         specs: [
@@ -107,7 +113,7 @@ export const projects: Project[] = [
         ),
         team: {
             name: 'SoundNow',
-            members: ['Yeji Kim', 'Hyunjun Ahn', 'Geonwoo Kim', 'Seongyeol Lee']
+            members: ['Hyunjun Ahn', 'Yeji Kim', 'Geonwoo Kim', 'Seongyeol Lee']
         },
         // imageSrc: '/image/personaldecoder.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
