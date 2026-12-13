@@ -49,16 +49,13 @@ export const projects: Project[] = [
         year: '2026',
         title: 'How to do something for a stone',
         textAlign: 'justify',
-        descriptionWidth: '530px',
+        descriptionWidth: '440px',
         descriptionSnippet: (
             <>
-                An unmoving stone sits on the floor, and a robot driven by artificial intelligence keeps approaching it to speak.<br />
-                Hesitantly, the robot moves toward the stone, bumps into it, backs away, and tries again, photographing the surface with its camera each time.<br />
-                A language model turns those images into the robot's words.<br />
-                They are spoken aloud and projected as text on the wall.<br />
-                Reading the cracks and marks on the surface, the robot slowly guesses over the course of a day where the stone came from.<br />
-                The stone never responds.<br />
-                Still, as viewers follow the robot's words and movements, they begin to look at the stone differently, as something that can be addressed rather than a mere object.
+                An unmoving stone sits on the floor as a robot driven by artificial intelligence repeatedly approaches it to speak, hesitantly moving closer, bumping into it, backing away, and trying again while photographing its surface each time.<br />
+                A language model translates these captured images into the robot's words, which are spoken aloud and projected as text across the wall.<br />
+                Reading the cracks and marks along the surface, the robot slowly speculates over the course of a day on where the stone might have come from, even though the stone never responds.<br />
+                Still, as viewers follow the robot's persistent words and movements, they begin to perceive the stone differently, encountering it as something that can be addressed rather than a mere object.
             </>
         ),
         specs: [
