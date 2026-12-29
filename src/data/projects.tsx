@@ -124,10 +124,10 @@ export const projects: Project[] = [
     },
     {
         id: 'device',
-        label: 'RF-Based Immersive Audience Device',
+        label: 'RF-Based Immersive Performance Device',
         category: 'engineering',
         year: '2026',
-        title: 'RF-Based Immersive Audience Device',
+        title: 'RF-Based Immersive Performance Device',
         textAlign: 'left',
         descriptionSnippet: (
             <>
