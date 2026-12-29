@@ -157,6 +157,21 @@ export const projects: Project[] = [
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
+        id: 'rotaryprojectionmapping',
+        label: 'Rotary Multi-Surface Projection Mapping',
+        category: 'engineering',
+        year: '2026',
+        title: 'Rotary Multi-Surface Projection Mapping',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        // imageSrc: '/image/rotaryprojectionmapping.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
         id: 'heartratedance',
         label: 'Heart Rate Sensing Dance Visualization',
         category: 'engineering',

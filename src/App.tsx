@@ -252,7 +252,7 @@ function App() {
   const [profileImgCount, setProfileImgCount] = useState(1)
   const [fishTankImgId, setFishTankImgId] = useState('DSC01525')
   const [slideshowIndex, setSlideshowIndex] = useState(0)
-  const [activeCategory, setActiveCategory] = useState<'art' | 'engineering'>('art')
+  const [activeCategory, setActiveCategory] = useState<'art' | 'engineering' | null>('art')
   const [isDarkMode, setIsDarkMode] = useState(
     window.matchMedia('(prefers-color-scheme: dark)').matches
   )
@@ -366,14 +366,18 @@ function App() {
     , [activeProjectId])
 
   useEffect(() => {
-    if (activeProject && !activeProject.isProfile) {
+    if (activeProject?.isProfile) {
+      setActiveCategory(null)
+    } else if (activeProject) {
       setActiveCategory(activeProject.category === 'engineering' ? 'engineering' : 'art')
     }
   }, [activeProject])
 
   const profileProject = useMemo(() => projects.find(p => p.isProfile) || null, [])
   const visibleProjects = useMemo(() =>
-    projects.filter(p => !p.isProfile && (p.category || 'art') === activeCategory)
+    activeCategory
+      ? projects.filter(p => !p.isProfile && (p.category || 'art') === activeCategory)
+      : []
     , [activeCategory])
 
   // Timers for animated content
@@ -446,10 +450,8 @@ function App() {
   }
 
   const handleCategoryChange = (category: 'art' | 'engineering') => {
-    if (activeCategory !== category) {
-      setActiveCategory(category)
-      navigate('/')
-    }
+    setActiveCategory(category)
+    navigate('/')
   }
 
   return (
