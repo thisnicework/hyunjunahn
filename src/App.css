@@ -297,6 +297,12 @@ html.dark-mode .social-icon {
   max-width: 670px;
 }
 
+#fishtankogaki .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
 #howtodosomethingforastone .slideshow-figure {
   width: 984px;
   max-width: 670px;

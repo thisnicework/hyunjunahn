@@ -87,6 +87,32 @@ export const projects: Project[] = [
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
+        id: 'fishtankogaki',
+        label: 'Fish Tank Ogaki',
+        category: 'engineering',
+        year: '2026',
+        title: 'Fish Tank Ogaki',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        services: [
+            'Goldfish',
+            'Mecanum Wheel',
+            '4-channel Motor Driver',
+            'Raspberry Pi CM4S',
+            'IMX500',
+            'YOLO11n',
+            'MSPM0G3507',
+            'BMI270',
+            'MLX90393',
+        ],
+        // imageSrc: '/image/fishtankogaki.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
         id: 'howtodosomethingforastone',
         label: 'How to do something for a stone',
         year: '2026',
@@ -226,7 +252,7 @@ export const projects: Project[] = [
         ],
         services: [
             'Goldfish',
-            'Mechanum Wheel',
+            'Mecanum Wheel',
             '4-channel Motor Driver',
             'Teensy 4.1',
             'Pixy 2.1',

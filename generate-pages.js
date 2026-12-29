@@ -11,6 +11,7 @@ const projects = [
     { id: 'multiverse', title: 'Multiverse', image: 'DSC00800.jpg' },
     { id: 'rotaryvr', title: 'Rotary VR', image: 'DSC00800.jpg' },
     { id: 'hapticfeedbackbutton', title: 'Haptic Feedback Button', image: 'DSC00800.jpg' },
+    { id: 'fishtankogaki', title: 'Fish Tank Ogaki', image: 'DSC00800.jpg' },
     { id: 'howtodosomethingforastone', title: 'How to do something for a stone', image: 'IMG_9236.JPG' },
     { id: 'device', title: 'RF-Based Immersive Performance Device', image: 'DSC00800.jpg' },
     { id: 'magiceducationapp', title: 'Magic Education Application', image: 'DSC00800.jpg' },
