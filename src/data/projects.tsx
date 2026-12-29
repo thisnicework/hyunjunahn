@@ -69,6 +69,7 @@ export const projects: Project[] = [
                 Coming soon
             </>
         ),
+        client: 'Geonwoo Kim',
         // imageSrc: '/image/directionalspeaker.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
