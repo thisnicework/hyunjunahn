@@ -252,6 +252,7 @@ function App() {
   const [profileImgCount, setProfileImgCount] = useState(1)
   const [fishTankImgId, setFishTankImgId] = useState('DSC01525')
   const [slideshowIndex, setSlideshowIndex] = useState(0)
+  const [activeCategory, setActiveCategory] = useState<'art' | 'engineering'>('art')
   const [isDarkMode, setIsDarkMode] = useState(
     window.matchMedia('(prefers-color-scheme: dark)').matches
   )
@@ -364,6 +365,17 @@ function App() {
     projects.find(p => p.id === activeProjectId) || null
     , [activeProjectId])
 
+  useEffect(() => {
+    if (activeProject && !activeProject.isProfile) {
+      setActiveCategory(activeProject.category === 'engineering' ? 'engineering' : 'art')
+    }
+  }, [activeProject])
+
+  const profileProject = useMemo(() => projects.find(p => p.isProfile) || null, [])
+  const visibleProjects = useMemo(() =>
+    projects.filter(p => !p.isProfile && (p.category || 'art') === activeCategory)
+    , [activeCategory])
+
   // Timers for animated content
   useEffect(() => {
     setSlideshowIndex(0)
@@ -436,10 +448,35 @@ function App() {
   return (
     <div className="app-main">
       <nav id="option">
-        {projects.map((project, index) => (
+        {profileProject && (
+          <p
+            key={profileProject.id}
+            id="name"
+            className={activeProjectId === profileProject.id ? 'active' : ''}
+            onClick={() => handleProjectClick(profileProject.id)}
+          >
+            {profileProject.label}
+          </p>
+        )}
+        <div className="category-toggle">
+          <span
+            className={activeCategory === 'art' ? 'active' : ''}
+            onClick={() => setActiveCategory('art')}
+          >
+            Art
+          </span>
+          <span className="separator">/</span>
+          <span
+            className={activeCategory === 'engineering' ? 'active' : ''}
+            onClick={() => setActiveCategory('engineering')}
+          >
+            Engineering
+          </span>
+        </div>
+        {visibleProjects.map((project, index) => (
           <p
             key={project.id}
-            id={project.id === 'hyunjunahn' ? 'name' : (index === 1 ? 'second' : 'first')}
+            id={index === 0 ? 'second' : 'first'}
             className={activeProjectId === project.id ? 'active' : ''}
             onClick={() => handleProjectClick(project.id)}
           >

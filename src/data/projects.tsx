@@ -3,6 +3,7 @@ import React from 'react';
 export interface Project {
     id: string;
     label: string;
+    category?: 'art' | 'engineering';
     year?: string;
     title?: string;
     descriptionSnippet?: React.ReactNode;
@@ -28,14 +29,43 @@ export const projects: Project[] = [
         isProfile: true,
     },
     {
+        id: 'asbuilt',
+        label: 'As Built',
+        year: '2027',
+        title: 'As Built',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Coming soon
+            </>
+        ),
+        // imageSrc: '/image/asbuilt.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'multiverse',
+        label: 'Multiverse',
+        year: '2027',
+        title: 'Multiverse',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Coming soon
+            </>
+        ),
+        // imageSrc: '/image/multiverse.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
         id: 'greenpig',
         label: 'Green Pig',
+        category: 'engineering',
         year: '2026',
         title: 'Green Pig',
         textAlign: 'left',
         descriptionSnippet: (
             <>
-                Coming soon
+                Not archived yet
             </>
         ),
         team: {
@@ -78,6 +108,25 @@ export const projects: Project[] = [
             members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
         },
         imageSrcs: ['/image/IMG_9236.JPG', '/image/IMG_9237.JPG'],
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'device',
+        label: 'Device',
+        category: 'engineering',
+        year: '2026',
+        title: 'Device',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        team: {
+            name: 'LaNA',
+            members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
+        },
+        // imageSrc: '/image/device.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
