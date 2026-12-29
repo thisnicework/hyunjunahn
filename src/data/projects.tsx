@@ -57,11 +57,11 @@ export const projects: Project[] = [
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
-        id: 'greenpig',
-        label: 'Green Pig',
+        id: 'rotaryvr',
+        label: 'Rotary VR',
         category: 'engineering',
         year: '2026',
-        title: 'Green Pig',
+        title: 'Rotary VR',
         textAlign: 'left',
         descriptionSnippet: (
             <>
@@ -71,7 +71,22 @@ export const projects: Project[] = [
         team: {
             members: ['Hyunjun Ahn', 'Hyungjin Ahn']
         },
-        // imageSrc: '/image/greenpig.jpg',
+        // imageSrc: '/image/rotaryvr.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'hapticfeedbackbutton',
+        label: 'Haptic Feedback Button',
+        category: 'engineering',
+        year: '2026',
+        title: 'Haptic Feedback Button',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Coming soon
+            </>
+        ),
+        // imageSrc: '/image/hapticfeedbackbutton.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
@@ -112,10 +127,10 @@ export const projects: Project[] = [
     },
     {
         id: 'device',
-        label: 'Device',
+        label: 'RF-Based Immersive Audience Device',
         category: 'engineering',
         year: '2026',
-        title: 'Device',
+        title: 'RF-Based Immersive Audience Device',
         textAlign: 'left',
         descriptionSnippet: (
             <>
@@ -127,6 +142,21 @@ export const projects: Project[] = [
             members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
         },
         // imageSrc: '/image/device.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'heartratedance',
+        label: 'Heart Rate Sensing Dance Visualization',
+        category: 'engineering',
+        year: '2025',
+        title: 'Heart Rate Sensing Dance Visualization',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        // imageSrc: '/image/heartratedance.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {

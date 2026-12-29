@@ -285,7 +285,13 @@ html.dark-mode .social-icon {
   max-width: 670px;
 }
 
-#greenpig .project-image {
+#hapticfeedbackbutton .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
+#rotaryvr .project-image {
   background-position: 50% 50%;
   background-size: 100%;
   max-width: 670px;
@@ -311,6 +317,12 @@ html.dark-mode .social-icon {
 }
 
 #device .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
+#heartratedance .project-image {
   background-position: 50% 50%;
   background-size: 100%;
   max-width: 670px;
