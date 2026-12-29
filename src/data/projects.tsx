@@ -168,7 +168,7 @@ export const projects: Project[] = [
             name: 'LaNA',
             members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
         },
-        client: 'Team Sfumato',
+        client: 'Team Sfumato · Gwacheon National Science Museum',
         // imageSrc: '/image/device.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -186,22 +186,6 @@ export const projects: Project[] = [
         ),
         client: 'Ansan City',
         // imageSrc: '/image/magiceducationapp.jpg',
-        // vimeoLink: 'https://vimeo.com/placeholder'
-    },
-    {
-        id: 'rotaryprojectionmapping',
-        label: 'Rotary Multi-Surface Projection Mapping',
-        category: 'engineering',
-        year: '2026',
-        title: 'Rotary Multi-Surface Projection Mapping',
-        textAlign: 'left',
-        descriptionSnippet: (
-            <>
-                Not archived yet
-            </>
-        ),
-        client: 'Seoul Institute of the Arts',
-        // imageSrc: '/image/rotaryprojectionmapping.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {

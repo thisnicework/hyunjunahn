@@ -15,7 +15,6 @@ const projects = [
     { id: 'howtodosomethingforastone', title: 'How to do something for a stone', image: 'IMG_9236.JPG' },
     { id: 'device', title: 'RF-Based Immersive Performance Device', image: 'DSC00800.jpg' },
     { id: 'magiceducationapp', title: 'Magic Education Application', image: 'DSC00800.jpg' },
-    { id: 'rotaryprojectionmapping', title: 'Rotary Multi-Surface Projection Mapping', image: 'DSC00800.jpg' },
     { id: 'inwalllightingcontrol', title: 'In-Wall Lighting Control', image: 'DSC00800.jpg' },
     { id: '3-2-1', title: '3, 2, 1...', image: 'DSC00800.jpg' },
     { id: 'heartratedance', title: 'Heart Rate Sensing Dance Visualization', image: 'DSC00800.jpg' },
