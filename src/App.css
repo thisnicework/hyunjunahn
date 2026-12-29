@@ -292,6 +292,12 @@ html.dark-mode .social-icon {
   max-width: 670px;
 }
 
+#directionalspeaker .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
 #rotaryvr .project-image {
   background-position: 50% 50%;
   background-size: 100%;

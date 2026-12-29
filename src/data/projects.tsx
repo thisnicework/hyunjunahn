@@ -58,6 +58,21 @@ export const projects: Project[] = [
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
+        id: 'directionalspeaker',
+        label: 'Directional Speaker Ambient System',
+        category: 'engineering',
+        year: '2027',
+        title: 'Directional Speaker Ambient System',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Coming soon
+            </>
+        ),
+        // imageSrc: '/image/directionalspeaker.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
         id: 'rotaryvr',
         label: 'Rotary VR',
         category: 'engineering',

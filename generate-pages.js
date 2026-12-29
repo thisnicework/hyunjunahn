@@ -9,6 +9,7 @@ const distPath = path.join(__dirname, 'dist');
 const projects = [
     { id: 'asbuilt', title: 'As Built', image: 'DSC00800.jpg' },
     { id: 'multiverse', title: 'Multiverse', image: 'DSC00800.jpg' },
+    { id: 'directionalspeaker', title: 'Directional Speaker Ambient System', image: 'DSC00800.jpg' },
     { id: 'rotaryvr', title: 'Rotary VR', image: 'DSC00800.jpg' },
     { id: 'hapticfeedbackbutton', title: 'Haptic Feedback Button', image: 'DSC00800.jpg' },
     { id: 'fishtankogaki', title: 'Fish Tank Ogaki', image: 'DSC00800.jpg' },
