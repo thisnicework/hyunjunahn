@@ -68,9 +68,6 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
-        team: {
-            members: ['Hyunjun Ahn', 'Hyungjin Ahn']
-        },
         // imageSrc: '/image/rotaryvr.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -83,7 +80,7 @@ export const projects: Project[] = [
         textAlign: 'left',
         descriptionSnippet: (
             <>
-                Coming soon
+                Not archived yet
             </>
         ),
         // imageSrc: '/image/hapticfeedbackbutton.jpg',
