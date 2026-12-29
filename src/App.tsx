@@ -445,6 +445,13 @@ function App() {
     navigate(`/${projectId}`)
   }
 
+  const handleCategoryChange = (category: 'art' | 'engineering') => {
+    if (activeCategory !== category) {
+      setActiveCategory(category)
+      navigate('/')
+    }
+  }
+
   return (
     <div className="app-main">
       <nav id="option">
@@ -461,14 +468,14 @@ function App() {
         <div className="category-toggle">
           <span
             className={activeCategory === 'art' ? 'active' : ''}
-            onClick={() => setActiveCategory('art')}
+            onClick={() => handleCategoryChange('art')}
           >
-            Art
+            New Media
           </span>
           <span className="separator">/</span>
           <span
             className={activeCategory === 'engineering' ? 'active' : ''}
-            onClick={() => setActiveCategory('engineering')}
+            onClick={() => handleCategoryChange('engineering')}
           >
             Engineering
           </span>

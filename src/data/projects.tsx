@@ -142,6 +142,21 @@ export const projects: Project[] = [
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
+        id: 'magiceducationapp',
+        label: 'Magic Education Application',
+        category: 'engineering',
+        year: '2025',
+        title: 'Magic Education Application',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        // imageSrc: '/image/magiceducationapp.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
         id: 'heartratedance',
         label: 'Heart Rate Sensing Dance Visualization',
         category: 'engineering',
