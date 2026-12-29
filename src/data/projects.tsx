@@ -13,6 +13,7 @@ export interface Project {
         name?: string;
         members: string[];
     };
+    client?: string;
     vimeoLink?: string;
     videoSrc?: string;
     imageSrc?: string;
@@ -68,6 +69,7 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
+        client: 'Seoul Institute of the Arts · EMK MUSICALS COMPANY',
         // imageSrc: '/image/rotaryvr.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -83,6 +85,7 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
+        client: 'Korea University Hospital',
         // imageSrc: '/image/hapticfeedbackbutton.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -109,6 +112,7 @@ export const projects: Project[] = [
             'BMI270',
             'MLX90393',
         ],
+        client: 'Hyunjun Ahn',
         // imageSrc: '/image/fishtankogaki.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -164,6 +168,7 @@ export const projects: Project[] = [
             name: 'LaNA',
             members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
         },
+        client: 'Team Sfumato',
         // imageSrc: '/image/device.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -179,6 +184,7 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
+        client: 'Ansan City',
         // imageSrc: '/image/magiceducationapp.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
@@ -194,7 +200,40 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
+        client: 'Seoul Institute of the Arts',
         // imageSrc: '/image/rotaryprojectionmapping.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'inwalllightingcontrol',
+        label: 'In-Wall Lighting Control',
+        category: 'engineering',
+        year: '2026',
+        title: 'In-Wall Lighting Control',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        client: 'CHANEL Fine Jewelry',
+        // imageSrc: '/image/inwalllightingcontrol.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: '3-2-1',
+        label: '3, 2, 1...',
+        category: 'engineering',
+        year: '2025',
+        title: '3, 2, 1...',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        client: 'Dohyun Lim',
+        // imageSrc: '/image/3-2-1.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
@@ -209,7 +248,24 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
+        client: 'Bohyun Kang',
         // imageSrc: '/image/heartratedance.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'discerning',
+        label: 'Discerning',
+        category: 'engineering',
+        year: '2024',
+        title: 'Discerning',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        client: 'Dohyun Lim',
+        // imageSrc: '/image/gambyeolhagi.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {

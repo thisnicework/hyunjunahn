@@ -221,6 +221,11 @@ const ProjectContent = ({ project, fishTankImgId, slideshowIndex }: { project: P
             ))}
           </p>
         )}
+        {project.client && (
+          <p className="project-client">
+            Client: {project.client}
+          </p>
+        )}
         {project.team && (
           <p className="project-team">
             {project.team.name

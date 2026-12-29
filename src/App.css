@@ -245,7 +245,8 @@ html.dark-mode .social-icon {
   white-space: normal;
 }
 
-.project-team {
+.project-team,
+.project-client {
   font-size: 19px;
   margin: 15px 0 11px 0;
   font-weight: 300;
@@ -340,7 +341,25 @@ html.dark-mode .social-icon {
   max-width: 670px;
 }
 
+#inwalllightingcontrol .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
 #heartratedance .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
+[id="3-2-1"] .project-image {
+  background-position: 50% 50%;
+  background-size: 100%;
+  max-width: 670px;
+}
+
+#discerning .project-image {
   background-position: 50% 50%;
   background-size: 100%;
   max-width: 670px;
@@ -583,7 +602,8 @@ html.dark-mode .social-icon {
   .project-specs,
   .project-description,
   .project-services,
-  .project-team {
+  .project-team,
+  .project-client {
     font-size: 22px;
     margin: 0 0 15px 0;
     white-space: normal !important;
@@ -591,7 +611,8 @@ html.dark-mode .social-icon {
     line-height: 1.2;
   }
 
-  .project-team {
+  .project-team,
+  .project-client {
     font-size: 19px;
   }
 
