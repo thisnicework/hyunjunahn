@@ -232,6 +232,9 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
+        team: {
+            members: ['Hyunjun Ahn', 'Yeji Kim']
+        },
         client: 'Bohyun Kang',
         // imageSrc: '/image/heartratedance.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
