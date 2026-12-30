@@ -180,10 +180,6 @@ export const projects: Project[] = [
                 Not archived yet
             </>
         ),
-        team: {
-            name: 'LaNA',
-            members: ['Hyunjun Ahn', 'Jaeyoon Cha', 'Jaeyi Cha']
-        },
         client: 'Team Sfumato · Gwacheon National Science Museum',
         // imageSrc: '/image/device.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
@@ -192,7 +188,7 @@ export const projects: Project[] = [
         id: 'magiceducationapp',
         label: 'Magic Education Application',
         category: 'engineering',
-        year: '2025',
+        year: '2026',
         title: 'Magic Education Application',
         textAlign: 'left',
         descriptionSnippet: (
@@ -202,6 +198,22 @@ export const projects: Project[] = [
         ),
         client: 'Ansan City',
         // imageSrc: '/image/magiceducationapp.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: 'rotaryprojectionmapping',
+        label: 'Rotary Multi-Surface Projection Mapping',
+        category: 'engineering',
+        year: '2026',
+        title: 'Rotary Multi-Surface Projection Mapping',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        client: 'Seoul Institute of the Arts',
+        // imageSrc: '/image/rotaryprojectionmapping.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
@@ -218,6 +230,22 @@ export const projects: Project[] = [
         ),
         client: 'CHANEL Fine Jewelry',
         // imageSrc: '/image/inwalllightingcontrol.jpg',
+        // vimeoLink: 'https://vimeo.com/placeholder'
+    },
+    {
+        id: '2.5d',
+        label: '2.5D',
+        category: 'engineering',
+        year: '2025',
+        title: '2.5D',
+        textAlign: 'left',
+        descriptionSnippet: (
+            <>
+                Not archived yet
+            </>
+        ),
+        client: 'Hyunjun Ahn',
+        // imageSrc: '/image/2.5d.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
     },
     {
@@ -238,19 +266,16 @@ export const projects: Project[] = [
     },
     {
         id: 'heartratedance',
-        label: 'Heart Rate Sensing Dance Visualization',
+        label: 'HR Monitor for Dance Visualization',
         category: 'engineering',
         year: '2025',
-        title: 'Heart Rate Sensing Dance Visualization',
+        title: 'HR Monitor for Dance Visualization',
         textAlign: 'left',
         descriptionSnippet: (
             <>
                 Not archived yet
             </>
         ),
-        team: {
-            members: ['Hyunjun Ahn', 'Yeji Kim']
-        },
         client: 'Bohyun Kang',
         // imageSrc: '/image/heartratedance.jpg',
         // vimeoLink: 'https://vimeo.com/placeholder'
